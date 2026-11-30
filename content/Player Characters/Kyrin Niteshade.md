@@ -16,6 +16,10 @@ One of Kyrin's psionic abilities, it allows her to establish a telepathic connec
 
 Another psionic ability of Kyrin's. She can manifest daggers with her mind to stab or throw, and teleport to where these blades land.
 
+## Rogue's Mantle
+
+One of Kyrin's magic items, it allows her to teleport into shadows. And also cast Antagonise, apparently.
+
 ## Sun Blade
 
 One of Kyrin's swords, the Sun Blade is made of pure sunlight. When she is not fighting with it, the sword is only a hilt.

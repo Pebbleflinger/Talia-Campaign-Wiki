@@ -6,6 +6,7 @@ aliases:
 tags:
   - ancestry
   - Abyss
+  - demon
 ---
 Denizens of the [[Abyss]]. Demons are pure chaotic evil, and act only in their own interest. They are unpredictable, and while some are beastly and mindless, others are stealthy and cunning.
 

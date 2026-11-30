@@ -9,11 +9,11 @@ tags:
   - Void
   - PlayerCharacter
 ---
-A [[Human]] warlock changed by spending twelve years in the [[Void]], who takes on a monstrous form to fight with his claws.
+A [[Human]] warlock changed by spending twelve years in the [[Void]], who takes on a monstrous form to fight with his claws. Emilio's gauntlets can consume corpses, leaving no trace. Consuming slain [[Void#Voidborn|Voidborn]] is evidently satisfying to Emilio, and eating the powerful ones grant him new boons he can use while in his Void Form. However, he can also eat the corpses of non-Voidborn creatures though they don't give him any new powers. Eating non-Voidborn has a severe negative impact on Emilio's emotions.
 
 ## Void Form
 
-Emilio's true form. It is closer to that of a [[Void#Voidborn|Voidborn]], though he still looks human. When Emilio transforms, the white of his eyes go black and his claws grow and spark with energy. His voice becomes deeper and rougher, and he can't concentrate on spells. However, he can use powerful boons to further increase his combat abilities.
+Emilio's true form. It is closer to that of a [[Void#Voidborn|Voidborn]], though he still looks human. When Emilio transforms, the white of his eyes go black and his claws grow and spark with energy. His voice becomes deeper and rougher, and he can't concentrate on spells. However, he can use powerful Void-tainted Boons to further increase his combat abilities.
 
 ## Robe of Stars
 

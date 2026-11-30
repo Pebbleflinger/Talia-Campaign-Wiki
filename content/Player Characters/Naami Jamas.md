@@ -33,7 +33,7 @@ A small carving of a dog. Upon saying the command word "ambulance", the figurine
 
 ## Fade
 
-Naami's Umbral Spirit, a shadowy panther brought into being by a spell and a black sapphire. Fade does not speak, but she understands the languages Naami speaks.
+Naami's Umbral Spirit, a shadowy panther brought into being by a spell and a black sapphire. Fade does not speak, but understands the languages Naami speaks. Fade can become invisible in low light environments, and Naami sometimes rides on her back.
 
 ## Wand of Catnap
 
