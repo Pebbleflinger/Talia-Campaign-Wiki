@@ -10,7 +10,7 @@ One of the Master Artificers in the service of [[Brigh]] on Axis in [[Mechanus]]
 
 The party first met Kazzim on the 8th of Decimus 1497 and asked for his help with the [[Kyrin Niteshade#Beacon of Doom|Beacon of Doom]]. Kazzim was fascinated by the artifact and studied it for a few days.
 
-The second time the party visited Mechanus, on the 6th of Secundus 1498, they spoke only with Kazzim's assistant, [[Kess Al'dín|Kess]].
+The second time the party visited Mechanus, on the 6th of Secundus 1498, they spoke only with Kazzim's apprentice, [[Kess Al'dín|Kess]].
 
 ## Crafting
 

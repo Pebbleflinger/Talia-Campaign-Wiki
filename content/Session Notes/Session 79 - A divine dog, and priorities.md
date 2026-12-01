@@ -83,7 +83,7 @@ Fearghas asks Shalkoc to fly the island to Taldor so people can trade. We make a
 
 Shalkoc wants to build a temple for his pig-god. Kyrin pleads that we don't have time for this! Fearghas casts **Minor Illusion** to make a pig-temple. Shalkoc is delighted.
 
-We finally head to the **Locus**. Emilio is very worried about going to Hell, he's sweating bullets anticipating it might be like the [[Void]]. Plex admits he stole something last time he was in Hell. Aviana says it was her sanity. She had one before? Plex confesses he stole a bunch of **Silver Tears**, and he also freed Glim the spice trader, who was enslaved to a devil. Oh dear.
+We finally head to the **Locus**. Emilio is very worried about going to Hell, he's sweating bullets anticipating it might be like the [[Void]]. Plex admits he stole something last time he was in Hell. Aviana says it was her sanity. She had one before? Plex confesses he stole a bunch of **[[Hell#Silver Tears|Silver Tears]]**, and he also freed Glim the spice trader, who was enslaved to a devil. Oh dear.
 
 Plex teleports us to the **Bronze Citadel** in [[Hell#Avernus|Avernus]]. Fearghas hands a [[spellgem]] of **Sending** to Shalkoc so he can contact Zariel. Emilio remarks that it's pretty hot in here. You don't say? Fireballs are raining from the sky, and the air stinks of sulphur and soot. Kyrin asks about Hell so we don't get ourselves fried on the spot. Fearghas explains about the paramount importance of the letter of the law, that there is NO tourist tax, don't believe that. Plex and Aviana want their money back. She says she bought NFTs in Hell, oh no.
 

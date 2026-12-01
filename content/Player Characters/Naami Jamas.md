@@ -27,6 +27,10 @@ A white and silver robe embroidered with gold, gifted to Naami by [[Clementiel|M
 
 One of Naami's innate abilities, it allows her to see through darkness (natural and magical) for one minute.
 
+## Shadowslip
+
+Another innate ability of Naami's, it allows her to leave her body behind and disappear into her shadow. In shadow form she can slide along the floor and walls, but any damage makes her revert to her true form. After using Shadowslip, Naami's shadow disappears until the next long rest.
+
 ## Onyx Dog Figurine
 
 A small carving of a dog. Upon saying the command word "ambulance", the figurine turns into a black mastiff. Naami occasionally rides on the dog's back and affectionately calls him Dwen the Ambulance Dog or Dwen the Rock.

@@ -75,13 +75,13 @@ We consider killing Zariel somehow, and discuss the consequences for our souls. 
 
 We conclude that we need to coerce Zariel to sell Shalkoc's soul back to him, and Kyrin's soul back to her. We ask Shaik for advice on how to get to the 3rd layer. She muses that **an act of great craftsmanship** could get us invited to Torag's realm, or maybe **big dwarven heroics**! Shalkoc asks Shaik "Where do angels cry?" Because angel tears can help people? He asks if people are going to cry at the funeral. Shaik's face goes to stone and she says you will not find angel tears in Heaven. You will have to go to the depths of [[Hell]], where celestials are endlessly tortured in **Mephistopheles**' dungeons. That is what **Silver Tears** are.
 
-I did not know… I did not know what Silver Tears were. Light forgive me. I did not know… The floor seems to shift under my feet, I clench my fists. My head burns. Do not fall and cry. There is nothing I can do now. But I know the truth.
+I did not know… I did not know what [[Hell#Silver Tears|Silver Tears]] were. Light forgive me. I did not know… The floor seems to shift under my feet, I clench my fists. My head burns. Do not fall and cry. There is nothing I can do now. But I know the truth.
 
 Fearghas' idea:
 
 - Get to [[Hell#Dis|Dis]] (either from the **Bronze Citadel**, the **Black Vents**, or the **River Styx**).
     
-- Threaten Zariel to use the **Beacon of Doom** in Dis and let Heaven invade.
+- Threaten Zariel to use the **[[Kyrin Niteshade#Beacon of Doom|Beacon of Doom]]** in Dis and let Heaven invade.
     
 
 It's a dangerous plan relying on Zariel being complacent, Kyrin having been in Hell as her innocent-looking child form Miri.
