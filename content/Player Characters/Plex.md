@@ -5,8 +5,13 @@ tags:
   - Goblin
   - PlayerCharacter
   - Fey
+  - Promise
 ---
 An elderly [[Goblin]] who is the shaman of his tribe. Plex can control gravity and time, but his true potential lies in his utterly unpredictable creativity. Unlike the rest of the party, Plex' plane of origin is the [[Feywild]].
+
+## Spriggan Staff
+
+Plex' main weapon, it is a gnarled and twisted oak staff which only allows a fey creature to attune to it. It allows Plex to cast several spells, and also to grow natural weapons such as fangs or claws.
 
 ## Shadow Lantern
 
@@ -15,6 +20,10 @@ A crude black iron lantern that can be carried safely only by Plex and Aviana, a
 ## Fishy Magic
 
 One of Plex' Mythic abilities, it allows him to make a copy of a spell right after casting it. However, the copy always smells like fish.
+
+## Convincing Arguments
+
+Another of Plex' Mythic abilities, it allows him to make a creative speech to convince someone else or himself that they are not suffering a status effect.
 
 ## Planetrotting
 

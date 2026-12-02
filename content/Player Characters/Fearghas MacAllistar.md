@@ -5,13 +5,17 @@ aliases:
 tags:
   - PlayerCharacter
   - Dwarf
+  - Promise
 ---
-A [[Dwarf]] of [[Lessia]] extremely accomplished in magic. Also an alchemist by trade, Fearghas is one of the leaders of [[Promise]].
+A [[Dwarf]] of [[Lessia]] extremely accomplished in magic. Also an alchemist by trade, Fearghas is one of the leaders of [[Promise]]. Fearghas is affectionately known as Whaleghas for the many times he has Polymorphed himself into a Stone Whale to save the party. Though he is prone to anger and his grumbling knows no bounds, he cares for the rest of the party. Mostly. Not for Plex.
 
 ## Bag of Scolding
 
 Fearghas' Bag of Holding, but it regularly throws creative insults at him. Favourites include but are not limited to:
 - Your last two braincells are fighting for third place.
+- If you ever had a clever thought, it died alone and afraid.
+- You snatched defeat from the jaws of victory.
+- Expectations were low, but I see you brought a shovel.
 
 ## Traitorous Blood
 

@@ -16,6 +16,8 @@ The first layer of Hell, it is ruled by the Archdevil [[Zariel]]. Avernus is a d
 
 A wide crater located on Avernus. It is actually a planar wound, a spot where two planes were fused by a Wish spell and were then torn open by the denizens of Hell. Fearghas' research into the Black Vents made mention of the [[Demon]] Lord of Monsters and Multitude, [[Lamashtu]].
 
+The party passed through the Black Vents on the 12th of Decimus 1497 and was forced to run from a giant smoke creature only known as Giru of the Black Flame.
+
 ## Dis
 
 The second layer of Hell, it is an endless city of burning heat dominated by the Iron Tower where the Archdevil [[Dispater]] rules in his paranoia.

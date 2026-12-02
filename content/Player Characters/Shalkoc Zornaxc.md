@@ -5,6 +5,7 @@ aliases:
 tags:
   - PlayerCharacter
   - Dragonborn
+  - Promise
 ---
 A [[Dragonborn]] monk who is, to his great despair, green and no longer black. The K is silent. Shalkoc can drink anyone under the table on account of being immune to poison.
 

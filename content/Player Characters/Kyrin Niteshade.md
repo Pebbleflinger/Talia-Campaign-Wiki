@@ -5,6 +5,7 @@ aliases:
 tags:
   - Changeling
   - PlayerCharacter
+  - Promise
 ---
 A [[Changeling]] from [[Taldor#Taldor Augusta|Taldor Augusta]]. Orphaned at a young age, Kyrin developed the skills of a spy and an assassin. In addition to her psionic powers, she can exert some control over her sentient shadow.
 
@@ -23,6 +24,10 @@ One of Kyrin's magic items, it allows her to teleport into shadows. And also cas
 ## Sun Blade
 
 One of Kyrin's swords, the Sun Blade is made of pure sunlight. When she is not fighting with it, the sword is only a hilt.
+
+## Sheeshah of Revelations
+
+A pipe Kyrin found while panic-looting in the [[Hell#Black Vents|Black Vents]], it allows her to receive a vision while smoking what we assume is oregano.
 
 ## Portable Hole
 

@@ -6,6 +6,7 @@ tags:
   - PlayerCharacter
   - Halfling
   - Ildilas
+  - Promise
 ---
 A [[Halfling]] from the remote island of [[Ildilas]]. She excels in healing magic, but limits her own potential by wearing two bracelets known as spellwards.
 
@@ -38,6 +39,10 @@ A small carving of a dog. Upon saying the command word "ambulance", the figurine
 ## Fade
 
 Naami's Umbral Spirit, a shadowy panther brought into being by a spell and a black sapphire. Fade does not speak, but understands the languages Naami speaks. Fade can become invisible in low light environments, and Naami sometimes rides on her back.
+
+## Earthboard
+
+A large slab of granite Naami found while passing through the [[Hell#Black Vents|Black Vents]]. It is too heavy to be carried unless she is attuned to it, so she has asked Aviana to carry it, since her muscles are so big. Naami has used the Earthboard to ride across the sea floor by the shore of [[Taldor#Taldor Augusta|Taldor Augusta]] and avoid drowning.
 
 ## Wand of Catnap
 
