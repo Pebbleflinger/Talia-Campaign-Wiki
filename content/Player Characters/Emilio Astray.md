@@ -26,6 +26,10 @@ A nonmagical pendant found in the [[Sibriex]] lair. Emilio was fascinated by the
 
 He later gifted the pendant to [[Aradeia]] as an apology for fighting her and her sister. The Siren understood it as him courting her, and she has been smitten by Emilio ever since.
 
+## Hearthkeeper's Spark
+
+A shard of a spirit, it appears as a piece of coal. When lit on fire, it burns blue. It will burn anything as though eating a snack. The Spark was given to the party by [[Jubilost Narthropple]] in [[Hell#Dis|Dis]].
+
 ---
 
 > [!NOTE]- Mentioned in Sessions

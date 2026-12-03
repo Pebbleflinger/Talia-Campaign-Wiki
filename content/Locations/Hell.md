@@ -20,7 +20,7 @@ The party passed through the Black Vents on the 12th of Decimus 1497 and was for
 
 ## Dis
 
-The second layer of Hell, it is an endless city of burning heat dominated by the Iron Tower where the Archdevil [[Dispater]] rules in his paranoia.
+The second layer of Hell, it is an endless city of burning heat dominated by the Iron Tower where the Archdevil [[Dispater]] rules in his paranoia. Permits are required to do anything or be anywhere, and while these permits can be acquired with a long wait, most people just bribe the right devil to get them faster. While in Dis, it is very difficult to work spells of the Divination, Illusion, or Enchantment schools of magic.
 
 ## Cania
 

@@ -9,7 +9,7 @@ A flying island, home to the party. It was formerly part of [[Deadlight]], and i
 
 ## Springseed Forest
 
-A forest of beautiful trees close to the town of Promise. The seeds originated on [[Nirvana]] and the trees bear fruit year round. Springseed trees can also awaken as Treants and defend their caretakers. The forest is tended by the Dryad Joline.
+A forest of beautiful trees close to the town of Promise. The seeds originated on [[Nirvana]] and the trees bear fruit year round. Springseed trees can also awaken as Treants and defend their caretakers. The forest is tended by the Dryad [[Joline]].
 
 
 ---
