@@ -13,7 +13,7 @@ A band of children who like to run around the forest with blowguns and small bow
 
 ## Nexus of Binding
 
-A magical barrier around the Nullstone Monolith. The Nexus prevents magical intrusion and planar travel. This has the side effect of keeping the Goblins of [[Plex]]' tribe on Promise in spite of [[Elsa]]'s curse.
+A magical barrier around the Nullstone Monolith, received as part of a deal with [[Utgard-Loki]]. The Nexus prevents magical intrusion and planar travel. This has the side effect of keeping the Goblins of [[Plex]]' tribe on Promise in spite of [[Elsa]]'s curse.
 
 ## Springseed Forest
 
