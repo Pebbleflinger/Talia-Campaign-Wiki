@@ -1,6 +1,7 @@
 ---
 type: article
 aliases:
+  - Ethereal Plane
 tags:
   - plane
 ---

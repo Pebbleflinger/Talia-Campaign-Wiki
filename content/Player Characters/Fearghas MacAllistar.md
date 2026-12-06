@@ -17,6 +17,10 @@ Fearghas' Bag of Holding, but it regularly throws creative insults at him. Favou
 - You snatched defeat from the jaws of victory.
 - Expectations were low, but I see you brought a shovel.
 
+## Decanter of Endless Water
+
+As the name suggests, this magic item creates water. Fearghas bought it in [[Muspelheim]] from a [[Frost Giant]] who likely stole the Decanter.
+
 ## Traitorous Blood
 
 A disturbing spell Fearghas can cast to control the blood of a creature, allowing him to puppeteer it. Naami has expressed great concern over the use of that spell, but Fearghas responded with "I'd rather have it and not need it than need it and not have it." The party learnt this spell is used by Blood [[Hag|Hags]] as an art of [[Gyronna]]'s.

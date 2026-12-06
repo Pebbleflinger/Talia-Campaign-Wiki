@@ -21,6 +21,10 @@ Another psionic ability of Kyrin's. She can manifest daggers with her mind to st
 
 One of Kyrin's magic items, it allows her to teleport into shadows. And also cast Antagonise, apparently.
 
+## Tinkertop Boltblaster 1000
+
+Kyrin's crossbow, it was made in [[Mechanus]] by the Gnome engineer [[Arondriemus Hupperdook Tinkertop]].
+
 ## Sun Blade
 
 One of Kyrin's swords, the Sun Blade is made of pure sunlight. When she is not fighting with it, the sword is only a hilt.
