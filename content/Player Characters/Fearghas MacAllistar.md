@@ -25,6 +25,10 @@ As the name suggests, this magic item creates water. Fearghas bought it in [[Mus
 
 A disturbing spell Fearghas can cast to control the blood of a creature, allowing him to puppeteer it. Naami has expressed great concern over the use of that spell, but Fearghas responded with "I'd rather have it and not need it than need it and not have it." The party learnt this spell is used by Blood [[Hag|Hags]] as an art of [[Gyronna]]'s.
 
+## Blood magic
+
+Fearghas knows other spells reliant on blood, such as Blood Barrier, which draws the blood of allies to protect him.
+
 ## Glasses of True Seeing
 
 A pair of glasses that can be activated to gain Truesight for ten minutes.

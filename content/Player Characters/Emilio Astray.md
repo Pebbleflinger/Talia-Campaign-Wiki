@@ -10,7 +10,7 @@ tags:
   - PlayerCharacter
   - Promise
 ---
-A [[Human]] warlock changed by spending twelve years in the [[Void]], who takes on a monstrous form to fight with his claws. Emilio's gauntlets can consume corpses, leaving no trace. Consuming slain [[Void#Voidborn|Voidborn]] is evidently satisfying to Emilio, and eating the powerful ones grant him new boons he can use while in his Void Form. However, he can also eat the corpses of non-Voidborn creatures though they don't give him any new powers. Eating non-Voidborn has a severe negative impact on Emilio's emotions.
+A [[Human]] warlock changed by spending twelve years in the [[Void]], who takes on a monstrous form to fight with his claws. Unlike that of other humans, Emilio's blood is black, a mutation caused by the bond with his patron, [[Aurora]]. Emilio's gauntlets can consume corpses, leaving no trace. Consuming slain [[Void#Voidborn|Voidborn]] is evidently satisfying to Emilio, and eating the powerful ones grant him new boons he can use while in his Void Form. However, he can also eat the corpses of non-Voidborn creatures though they don't give him any new powers. Eating non-Voidborn has a severe negative impact on Emilio's emotions.
 
 ## Void Form
 

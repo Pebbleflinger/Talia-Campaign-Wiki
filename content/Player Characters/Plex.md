@@ -7,7 +7,7 @@ tags:
   - Fey
   - Promise
 ---
-An elderly [[Goblin]] who is the shaman of his tribe. Plex can control gravity and time, but his true potential lies in his utterly unpredictable creativity. Unlike the rest of the party, Plex' plane of origin is the [[Feywild]].
+An elderly [[Goblin]] who is the shaman of his tribe. Plex is accomplished in telekinesis and can control gravity and time, but his true potential lies in his utterly unpredictable creativity. Unlike the rest of the party, Plex' plane of origin is the [[Feywild]].
 
 ## Spriggan Staff
 
