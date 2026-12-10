@@ -29,6 +29,10 @@ Kyrin's crossbow, it was made in [[Mechanus]] by the Gnome engineer [[Arondriemu
 
 One of Kyrin's swords, the Sun Blade is made of pure sunlight. When she is not fighting with it, the sword is only a hilt.
 
+## Dragon Compass
+
+A compass Kyrin found in [[Imix]]' hoard. It points to the closest adult dragon. Kyrin sometimes idly takes out the compass to have a look and accidentally learns of a dragon's presence.
+
 ## Sheeshah of Revelations
 
 A pipe Kyrin found while panic-looting in the [[Hell#Black Vents|Black Vents]], it allows her to receive a vision while smoking what we assume is oregano.

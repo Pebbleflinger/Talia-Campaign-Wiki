@@ -4,7 +4,7 @@ aliases:
 tags:
   - Dragon
 ---
-The [[Dragon Aspect]] of Might, Dahak the Black.
+The [[Dragon Aspect]] of Might, Dahak the Black. Dahak attacked [[Deadlight]] in his search for [[Vrazzak]].
 
 ## Dahak's Left Eye
 
