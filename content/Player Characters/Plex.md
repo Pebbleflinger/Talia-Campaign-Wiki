@@ -39,7 +39,7 @@ A dragon existing in the [[Void]], glimpsed by the party through the portal in t
 
 ## Babbling Book of the Befuddled Braniac
 
-A book found in [[Mennon]]'s mansion. The book is sentient but refuses to open until it has seen the play *The Fall of the Gith*, performed by an all-Flumph cast.
+A book found in [[Mennon]]'s mansion. The book is sentient and has seen the world fade to grey before, but it refuses to open until it has seen the play *The Fall of the [[Gith]]*, performed by an all-[[Flumph]] cast.
 ## Plex' Chickens
 
 Small wooden statues of chickens, with tiny knife beaks. They can animate and attack. Seven of Plex' chickens were destroyed as the party fought to close the [[Void]] portal close to [[Ukgluz]], and the only survivor was picked up by [[Emilio Astray|Emilio]].

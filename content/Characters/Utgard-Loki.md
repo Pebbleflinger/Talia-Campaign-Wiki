@@ -1,6 +1,7 @@
 ---
 type: article
 aliases:
+  - Loki
 tags:
   - Jotunheim
 ---

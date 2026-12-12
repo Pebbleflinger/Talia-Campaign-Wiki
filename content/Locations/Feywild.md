@@ -20,6 +20,8 @@ Around the time of Titania's disappearance, the Feywild began to lose its colour
 
 The Feywild is home to many strange creatures. Among these are the bouncing sponges, yellow animals who live in herds. As the name suggests, they bounce up and down, increasing their speed with each bounce. After a visit to the Feywild, Plex and Aviana decided to take some sponges home to [[Promise]].
 
+Plex likes to ride on a sponge, even though they can't really be steered. The most famous example of this is his excursion in the [[Green Sea]] and capture of one naked French lord.
+
 ---
 
 > [!NOTE]- Mentioned in Sessions

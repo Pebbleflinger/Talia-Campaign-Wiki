@@ -17,6 +17,10 @@ Fearghas' Bag of Holding, but it regularly throws creative insults at him. Favou
 - You snatched defeat from the jaws of victory.
 - Expectations were low, but I see you brought a shovel.
 
+## Blackened Steel Scythe
+
+Crafted by Fearghas at the Forge of Visions in Forgeheart, this mysterious black scythe is covered in runes to contain evil. Fearghas' black scythe is unlike anything other worshippers of [[Torag]] have wrought at the Forge of Visions. As he was forging the scythe, he also heard the verses of [[Torag's Prophecy]].
+
 ## Decanter of Endless Water
 
 As the name suggests, this magic item creates water. Fearghas bought it in [[Muspelheim]] from a [[Frost Giant]] who likely stole the Decanter.
