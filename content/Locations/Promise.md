@@ -11,6 +11,14 @@ A flying island, home to the party. It was formerly part of [[Deadlight]], and i
 
 A band of children who like to run around the forest with blowguns and small bows. They are taught by [[Joline]] about poisonous plants, and they sometimes tie slower children to trees and use them as target practice. Though the children's parents disapprove, [[Kyrin Niteshade|Kyrin]] encourages them in their endeavours.
 
+## White Eagle tribe
+
+Aviana's family, the Goliath tribe was broken free of the Frost Giants' rule and now lives on Promise.
+
+## Goblin village
+
+Plex' tribesmen and women now call Promise home. The Nexus shields them from their teleportation curse, and so they have made a place for themselves on the flying island, making life all the more interesting for other townsfolk.
+
 ## Nexus of Binding
 
 A magical barrier around the Nullstone Monolith, received as part of a deal with [[Utgard-Loki]]. The Nexus prevents magical intrusion and planar travel. This has the side effect of keeping the Goblins of [[Plex]]' tribe on Promise in spite of [[Elsa]]'s curse.

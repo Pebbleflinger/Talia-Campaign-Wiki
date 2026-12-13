@@ -6,7 +6,7 @@ type: session
 
 **17:30**
 
-_Meanwhile, in the Feywild_.
+_Meanwhile, in the [[Feywild]]_.
 
 Plex and Aviana land by **[[Mennon]]**'s mansion, which is completely consumed by [[Feywild#The Grey|the Grey]]. They wander into the library, to which Plex was granted access to before… except for one room. They get into the forbidden room, where Plex picks up a spell scroll of **Ambling Abode**. They also find a [[Plex#Babbling Book of the Befuddled Braniac|heavy tome]] with a large eye on the front cover. The eye opens tiredly and goes "Oi! Get your dirty fingers off me!" The book refuses to open until its wish is granted. The book has seen the world fade to grey before, and contains records from that time.
 
