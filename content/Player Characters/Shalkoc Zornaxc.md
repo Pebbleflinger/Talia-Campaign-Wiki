@@ -11,6 +11,10 @@ A [[Dragonborn]] monk who is, to his great despair, green and no longer black. T
 
 Though he is a Dragonborn, Shalkoc has the soul of a dragon and when he dies, it returns to his hoard where he reincarnates into an egg. After hatching, he rapidly grows to his adult size again.
 
+## Nabu-Anshar
+
+As Dragonborn royalty, Shalkoc is the heir of Nabu-Anshar, the flying island the party calls [[Promise]]. Shalkoc can steer the island with his mind.
+
 ## Snack Pack
 
 Shalkoc's magic bag, it can fit large amounts of food and ingredients, and keep them from spoiling. Despite all of Shalkoc's magic gear, this is certainly his most prized possession.
