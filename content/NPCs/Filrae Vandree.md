@@ -13,6 +13,8 @@ A [[Drow]] matron who was pronounced dead and exiled from Drow society. She stol
 
 Formerly the boss of [[Naami Jamas|Naami]] and [[Kyrin Niteshade|Kyrin]].
 
+Filrae Vandree was the owner of the [[Emilio Astray#Robe of Stars|Robe of Stars]], before it was stolen by [[Lyrielle]] and given to [[Emilio Astray|Emilio]].
+
 A Legend Lore spell brings up the words: exile, revenge, ambition.
 
 ---

@@ -7,6 +7,8 @@ tags:
 ---
 [[Emilio Astray|Emilio]]'s adoptive mother, she is half-Elf and half-[[Drow]].
 
+Lyrielle stole the [[Emilio Astray#Robe of Stars|Robe of Stars]] from [[Filrae Vandree]], and sewed cat ears on the hood before giving it to Emilio.
+
 ---
 
 > [!NOTE]- Mentioned in Sessions
