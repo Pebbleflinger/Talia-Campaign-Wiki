@@ -1,6 +1,7 @@
 ---
 type: article
 aliases:
+  - Snow Elves
 tags:
   - ancestry
   - Elf

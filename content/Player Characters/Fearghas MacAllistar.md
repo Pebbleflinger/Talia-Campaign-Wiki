@@ -33,6 +33,10 @@ A disturbing spell Fearghas can cast to control the blood of a creature, allowin
 
 Fearghas knows other spells reliant on blood, such as Blood Barrier, which draws the blood of allies to protect him.
 
+## Rite of Profane Power
+
+One of Fearghas' Mythic Lich abilities, this ritual allows him to temporarily empower his spells. However, the rite requires a corpse and four hours of uninterrupted work, after which the corpse is erased from existence, leaving no trace.
+
 ## Glasses of True Seeing
 
 A pair of glasses that can be activated to gain Truesight for ten minutes.

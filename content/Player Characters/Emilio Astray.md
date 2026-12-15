@@ -20,6 +20,10 @@ Emilio's true form. It is closer to that of a [[Void#Voidborn|Voidborn]], though
 
 A powerful garment worn and treasured by Emilio. It was stolen from [[Filrae Vandree]] by [[Lyrielle]], and modified with cat ears on the hood. It allows him, among others, to enter the [[Astral Sea|Astral Plane]].
 
+## Ashen Memories
+
+A spell Emilio transcribed into his Book of Shadows. Ashen Memories grants him visions from the point of view of a fire, by touching the remaining ash or scorch marks and conducting a ten-minute ritual.
+
 ## Astral Hoardling
 
 On his visits to the Astral Plane, Emilio repeatedly encountered a friendly purple blob with two eyes. On the 6th of Secundus 1498 he decided to take the blob home, where Fearghas identified it as an Astral Hoardling. It lives in Emilio's backpack and temporarily absorbs items into its body, making Emilio's pack lighter. Additionally, the Hoardling is very fond of snacks.
