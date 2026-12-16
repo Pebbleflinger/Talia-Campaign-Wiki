@@ -13,6 +13,10 @@ An elderly [[Goblin]] who is the shaman of his tribe. Plex is accomplished in te
 
 Plex can bend the laws of chance. When he twists fate to influence the outcome of a roll and help or hinder a creature, this power inevitably backfires as it is passed back to the Dungeon Master.
 
+## Not Canon
+
+One of Plex' Mythic Trickster abilities. As the name suggests, it allows him to decide an event he saw... simply did not happen.
+
 ## Spriggan Staff
 
 Plex' main weapon, it is a gnarled and twisted oak staff which only allows a fey creature to attune to it. It allows Plex to cast several spells, and also to grow natural weapons such as fangs or claws.
